@@ -10,7 +10,7 @@ authorsEn:
   - "Shinnosuke Takamichi"
   - "William Chen"
   - "Sayaka SHIOTA"
-  - "Satoru Fukayama"
+  - "Satoru FUKAYAMA"
   - "Shinji WATANABE"
 date: "2026-09-08"
 type: "domestic"

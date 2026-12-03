@@ -11,7 +11,7 @@ authorsEn:
   - "Sayaka SHIOTA"
   - "Tomohiko NAKAMURA"
   - "Hitoshi SUDA"
-  - "Satoru Fukayama"
+  - "Satoru FUKAYAMA"
 date: "2026-06-05"
 type: "domestic"
 venueJa: "日本音響学会春季大会, 2-P-65, pp.1835-1838, 2026年6月5日."
