@@ -12,9 +12,9 @@ authorsEn:
   - "Tomohiko NAKAMURA"
   - "Hitoshi SUDA"
   - "Satoru FUKAYAMA"
-date: "2026-06-05"
+date: "2026-09-09"
 type: "domestic"
-venueJa: "日本音響学会春季大会, 2-P-65, pp.1835-1838, 2026年6月5日."
-venueEn: "Acoustical Society of Japan Spring Meeting, 2-P-65, pp.1835-1838, June 2026."
+venueJa: "日本音響学会春季大会, 2-P-65, pp.1835-1838, 2026年9月9日."
+venueEn: "Acoustical Society of Japan Spring Meeting, 2-P-65, pp.1835-1838, Sept. 2026."
 place: "金沢工業大学"
 ---
