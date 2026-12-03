@@ -8,7 +8,7 @@ authorsJa:
 authorsEn:
   - "Sayaka SHIOTA"
   - "Suzuka HORIE"
-  - "Sawato Furubayashi"
+  - "Sawato FURUBAYASHI"
   - "Shinnosuke Takamichi"
 date: "2026-06-26"
 type: "international"

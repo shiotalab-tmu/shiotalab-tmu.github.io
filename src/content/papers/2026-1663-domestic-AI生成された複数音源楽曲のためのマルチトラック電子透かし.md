@@ -5,7 +5,7 @@ authorsJa:
   - "高道 慎之介"
   - "塩田 さやか"
 authorsEn:
-  - "Sawato Furubayashi"
+  - "Sawato FURUBAYASHI"
   - "Shinnosuke Takamichi"
   - "Sayaka SHIOTA"
 date: "2026-09-08"
