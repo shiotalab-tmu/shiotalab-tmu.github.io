@@ -12,4 +12,5 @@ date: "2026-09-09"
 type: "domestic"
 venueJa: "日本音響学会秋季大会, 2-P-45, 2026年9月9日."
 venueEn: "Acoustical Society of Japan Autumn Meeting, 2-P-45, Sept. 2026."
+place: "金沢工業大学"
 ---
